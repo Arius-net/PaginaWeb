@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar Ofertas - Videojuegos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Game Deals Finder</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="buscar.html" class="active">Buscar</a>
+            <a href="tiendas.html">Tiendas</a>
+        </nav>
+    </header>
+    <main class="container">
+        <h2>Busca un Juego</h2>
+        <div id="search-section">
+            <input type="text" id="game-title-input" placeholder="Escribe el nombre del juego...">
+            <button id="search-button">Buscar</button>
+        </div>
+        <div id="search-results-container" class="grid-container">
+            </div>
+    </main>
+    <footer>
+        <p>Datos proporcionados por la <a href="https://apidocs.cheapshark.com/" target="_blank">API de CheapShark</a>.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

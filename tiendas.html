@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiendas Disponibles - Videojuegos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Game Deals Finder</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="buscar.html">Buscar</a>
+            <a href="tiendas.html" class="active">Tiendas</a>
+        </nav>
+    </header>
+    <main class="container">
+        <h2>Tiendas Soportadas</h2>
+        <div id="stores-container" class="grid-container store-grid">
+            <p class="loading">Cargando tiendas...</p>
+        </div>
+    </main>
+    <footer>
+        <p>Datos proporcionados por la <a href="https://apidocs.cheapshark.com/" target="_blank">API de CheapShark</a>.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
